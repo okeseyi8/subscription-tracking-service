@@ -1,12 +1,13 @@
 import { Router } from "express";
+import {  register, login, logOut } from "../controller/auth.controller.js";
+
 
 const authRouter = Router();
 
-authRouter.post("/login", (req, res) => {
-  // Handle login logic here
-});
-authRouter.post("/register", (req, res) => {
-  // Handle registration logic here
-});
+authRouter.post("/login", login);
+authRouter.post("/register", register);
+authRouter.post("/logout", logOut)
+
 
 export default authRouter;
+
